@@ -1,0 +1,136 @@
+body {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: hsl(30, 38%, 92%);
+  padding: 64px;
+}
+
+.contenedor {
+  background-color: hsl(0, 0%, 100%);
+  width: 700px;
+  border-radius: 12px;
+  display: flex;
+}
+
+.contenedor .imagen_desktop {
+  width: 50%;
+  border-radius: 12px 0 0 12px;
+}
+
+.contenedor .imagen_mobile {
+  display: none;
+}
+
+.contenedor .informacion {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 20px;
+}
+
+.informacion .nombre {
+  font-family: "Montserrat";
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  color: hsl(0, 0%, 0%);
+}
+
+.informacion .descripcion {
+  font-weight: 700;
+  font-family: "Franceus";
+  font-size: 40px;
+  line-height: 1;
+}
+
+.informacion .descripcion {
+  font-family: "Montserrat";
+  color: hsl(228, 12%, 48%);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.Precios {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.precios .precio {
+  font-weight: 700;
+  font-family: "Fraunces";
+  font-size: 44px;
+  color: hsl(158, 36%, 37%);
+}
+
+.precios .descuento {
+  font-family: "Montserrat";
+  color: hsl(228, 12%, 48%);
+  font-size: 14px;
+  text-decoration-line: line-through;
+}
+
+.boton {
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  border: 1px solid hsl(158, 36%, 37%);
+  border-radius: 8px;
+  padding: 16px 28px;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 375px) {
+  body {
+    padding: 12px 0 24px 0;
+  }
+  .contenedor {
+    flex-direction: column;
+    width: 90%;
+    max-width: 375px;
+    margin: 0 auto;
+  }
+
+  .contenedor .imagen_mobile {
+    width: 100%;
+    display: block;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .contenedor .imagen_desktop {
+    display: none;
+  }
+
+  .contenedor .informacion {
+    width: 100%;
+    padding: 20px 20px;
+    gap: 16px; 
+  }
+
+  .informacion .perfume {
+    font-size: 8px;
+    letter-spacing: 4px;
+  }
+
+  .informacion .nombre,
+  .precios .precio {
+    font-size: 24px;
+  }
+
+  .precios .descuento,
+  .informacion .descripcion {
+    font-size: 8px;
+  }
+
+  .boton {
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 12px;
+  }
+}
